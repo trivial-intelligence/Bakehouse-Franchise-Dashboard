@@ -1,0 +1,9 @@
+
+reflex==0.8.12
+databricks-sql-connector>=4
+databricks-sqlalchemy>=2
+databricks-sdk>=0.57
+asgiproxy>=0.2
+reflex-enterprise>=0.2
+pandas
+tabulate
